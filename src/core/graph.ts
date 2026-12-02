@@ -1,5 +1,5 @@
 // Modelo de grafo não direcionado, editor interativo e utilitários de
-// desenho usados pelas páginas de busca em largura, profundidade e AGM.
+// desenho usados pelas páginas de busca em largura, profundidade, Dijkstra e AGM.
 //
 // Assim como no programa Grafo do trabalho original, os vértices são
 // numerados de 0 a n-1 e a vizinhança é percorrida em ordem crescente.

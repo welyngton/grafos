@@ -1,4 +1,4 @@
-// Estrutura comum das páginas de "árvores em grafos" (BFS, DFS e AGM):
+// Estrutura comum das páginas de algoritmos em grafos (BFS, DFS, Dijkstra e AGM):
 // editor de grafo + escolha do vértice inicial + reprodutor de passos.
 
 import { EDIT_HINT, GraphEditor, GraphModel, exampleGraph, graphScene, rootedLayout } from '../core/graph';

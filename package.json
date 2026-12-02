@@ -1,9 +1,9 @@
 {
-  "name": "arvores",
+  "name": "grafos",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Aplicativo web para ensino e demonstração de árvores",
+  "description": "Aplicativo web para ensino e demonstracao de teoria dos grafos",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

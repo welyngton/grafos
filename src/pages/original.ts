@@ -7,7 +7,7 @@ import makefile from '../../trabalho-original/Makefile?raw';
 import { esc, highlight } from '../core/ui';
 import { CREDITS_HTML } from './credits';
 
-const REPO = 'https://github.com/welyngton/arvores/tree/main/trabalho-original';
+const REPO = 'https://github.com/welyngton/grafos/tree/main/trabalho-original';
 
 export function mountOriginal(root: HTMLElement) {
   root.innerHTML = `

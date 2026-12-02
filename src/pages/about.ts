@@ -7,9 +7,9 @@ export function mountAbout(root: HTMLElement) {
     <header class="page-head">
       <h1>Sobre</h1>
       <div class="intro">
-        <p><b>Árvores</b> é um aplicativo educacional que roda inteiramente no navegador, sem servidor, para ensinar e demonstrar
-        algoritmos sobre árvores. Ele revisita o trabalho de graduação de 2009 sobre Busca em Largura e amplia o tema para outras
-        árvores importantes em computação.</p>
+        <p><b>Grafos</b> é um aplicativo educacional que roda inteiramente no navegador, sem servidor, para ensinar e demonstrar
+        teoria dos grafos e seus algoritmos. Ele revisita o trabalho de graduação de 2009 sobre Busca em Largura e amplia o tema para
+        outros algoritmos clássicos em grafos: busca em profundidade, caminhos mínimos e árvore geradora mínima.</p>
       </div>
     </header>
 
@@ -30,7 +30,7 @@ export function mountAbout(root: HTMLElement) {
         <li>Destaque de sintaxe com highlight.js.</li>
         <li>Publicado no GitHub Pages por GitHub Actions a cada envio para a branch <code>main</code>.</li>
       </ul>
-      <p><a class="btn" href="https://github.com/welyngton/arvores" target="_blank" rel="noopener">Código-fonte no GitHub ↗</a></p>
+      <p><a class="btn" href="https://github.com/welyngton/grafos" target="_blank" rel="noopener">Código-fonte no GitHub ↗</a></p>
     </section>
   `;
 }

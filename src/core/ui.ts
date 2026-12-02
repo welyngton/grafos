@@ -38,13 +38,13 @@ export function highlight(code: string, lang: Lang): string {
 // A linguagem escolhida é lembrada entre páginas (preferência do visitante).
 function getLang(): Lang {
   try {
-    const v = localStorage.getItem('arvores.lang') as Lang | null;
+    const v = localStorage.getItem('grafos.lang') as Lang | null;
     if (v && LANGS.some((l) => l.id === v)) return v;
   } catch { /* armazenamento indisponível */ }
   return 'python';
 }
 function setLang(l: Lang) {
-  try { localStorage.setItem('arvores.lang', l); } catch { /* ignora */ }
+  try { localStorage.setItem('grafos.lang', l); } catch { /* ignora */ }
 }
 
 export interface ExtraTab {

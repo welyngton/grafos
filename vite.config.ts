@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 
-// O site é publicado em https://welyngton.github.io/arvores/
+// O site é publicado em https://welyngton.github.io/grafos/
 export default defineConfig({
-  base: '/arvores/',
+  base: '/grafos/',
 });
