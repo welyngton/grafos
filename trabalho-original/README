@@ -1,0 +1,32 @@
+			Trabalho I de Algoritmos e Teoria dos Grafos - Sobre Plugin da Busca em Largura no programa Grafo
+
+
+Professor:
+Andre Guedes
+
+Alunos:
+Welyngton Jose Vinicius Dal Pra - GRR20054107
+Ricardo Veiga da Fonseca - GRR20053499
+Rafael Rotelok - GRR20053337
+
+
+
+Foi escolhido fazer a Busca em Largura, como um plugin para o programa Grafo. O codigo basicamente faz eh procurar por um Vertice que nao tenha sido explorados ainda, caso ele ache um, ele insere este mesmo vertice em uma fila. Faz a verificacao de todos os seus vizinhos, caso nao tenha mais vizinhos a ser explorado, tira ele da fila e repete o processo para os seus vizinhos.
+
+Arquivos do trabalho:
+Makefile: Utilitario do linux para a manutencao de varios programas.
+BuscaLargura_rarot05_rivfo05_wepra05.c: Codigo com as funcoes do plugin.
+BuscaLargura_rarot05_rivfo05_wepra05.so: Plugin com a Busca em Largura para ser usado no programa Grafos.
+
+
+Funcoes utilizadas nos aplicativos:
+
+Pgin_info: Estipula as informacoes inicias do plugin (Funcao padrao do programa Grafo).
+BuscaLargura_rarot05_rivfo05_wepra05: Funcao principal do plugin, eh aonde contem as informacoes do algoritmo de Busca em Largura.
+
+
+makefile: o make possui as funcoes:
+	$ make (compila os dois aplicativos).
+	$ make clean (deleta os '.o' e os executaveis - todos os criados pelo make)
+	
+	Obs.: O define NDEBUG faz o codigo rodar com informacoes extras para depuracao.
